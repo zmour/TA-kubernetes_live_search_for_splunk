@@ -1,0 +1,7 @@
+[]
+access = read : [ * ], write : [ admin, sc_admin ]
+export = system
+
+[commands/k8slive]
+access = read : [ admin, sc_admin, power ], write : [ admin, sc_admin ]
+export = system
