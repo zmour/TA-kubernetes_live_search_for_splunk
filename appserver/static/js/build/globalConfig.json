@@ -397,7 +397,7 @@
     "meta": {
         "name": "TA-kubernetes_live_search_for_splunk",
         "restRoot": "TA_kubernetes_live_search_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "Kubernetes Live Search Add-on for Splunk",
         "schemaVersion": "0.0.10",
         "supportedThemes": [
